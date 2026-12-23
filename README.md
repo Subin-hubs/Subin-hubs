@@ -107,3 +107,5 @@ class SubinTamang extends Developer {
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:0e75b6,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
 </p>
+
+[![Get it on NIVA](https://www.nivaapk.tech/badges/get-it-on-niva.svg)](https://www.nivaapk.tech/apps/agrova?ref=badge)
